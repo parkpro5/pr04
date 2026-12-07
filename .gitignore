@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.local
+frontend/dist/
+backend/dist/
+.vercel/
+*.log
+
+.vercel
+.env*
+!.env.example
+
+# 로컬 전용: 개발 도구 설정, 실제 담당자 정보
+.claude/
+backend/prisma/staff.local.json
